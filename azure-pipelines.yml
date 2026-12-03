@@ -3,7 +3,6 @@ trigger:
     include: [main]
   paths:
     exclude: [docs/*]
-pool:
-  vmImage: ubuntu-latest
+pool: default
 steps:
 - script: echo "$(Build.SourceVersion)"
