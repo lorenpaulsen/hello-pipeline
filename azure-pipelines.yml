@@ -1,0 +1,9 @@
+trigger:
+  branches:
+    include: [main]
+  paths:
+    exclude: [docs/*]
+pool:
+  vmImage: ubuntu-latest
+steps:
+- script: echo "$(Build.SourceVersion)"
